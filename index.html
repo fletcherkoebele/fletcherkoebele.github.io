@@ -1,0 +1,491 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fletcher Koebele | Aerospace Engineering</title>
+
+    <meta name="description" content="Fletcher Koebele is an aerospace engineering student at Texas A&M University with engineering experience at NASA Johnson Space Center, Texas A&M RADLab, Formula SAE Electric, and incoming roles at SpaceX and FluxWorks.">
+
+    <meta name="author" content="Fletcher Koebele">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://fletcherkoebele.com/">
+
+    <meta property="og:title" content="Fletcher Koebele | Aerospace Engineering">
+    <meta property="og:description" content="Education and professional engineering experience of Fletcher Koebele.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://fletcherkoebele.com/">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Fletcher Koebele",
+        "url": "https://fletcherkoebele.com/",
+        "description": "Aerospace engineering student with experience in robotics, mechanical engineering, and aerospace systems.",
+        "sameAs": [
+            "https://www.linkedin.com/in/fletcherkoebele/",
+            "https://github.com/fletcherkoebele"
+        ],
+        "affiliation": {
+            "@type": "CollegeOrUniversity",
+            "name": "Texas A&M University",
+            "url": "https://www.tamu.edu/"
+        },
+        "knowsAbout": [
+            "Aerospace Engineering",
+            "Mechanical Engineering",
+            "Robotics",
+            "Mechanical Design",
+            "Structural Analysis",
+            "Thermal Analysis"
+        ]
+    }
+    </script>
+
+    <style>
+        :root {
+            --navy: #14263d;
+            --text: #334155;
+            --muted: #64748b;
+            --border: #e2e8f0;
+            --background: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont,
+                "Segoe UI", Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.65;
+        }
+
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 0 32px;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            min-height: 76px;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 750;
+            letter-spacing: -1px;
+            color: var(--navy);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            font-size: 14px;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: var(--navy);
+            text-decoration: underline;
+        }
+
+        .hero {
+            padding: 84px 0 64px;
+        }
+
+        .eyebrow {
+            color: var(--muted);
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 14px;
+        }
+
+        h1 {
+            color: var(--navy);
+            font-size: clamp(38px, 7vw, 58px);
+            line-height: 1.1;
+            letter-spacing: -2px;
+            margin: 0 0 22px;
+        }
+
+        .intro {
+            max-width: 640px;
+            font-size: 19px;
+            color: var(--muted);
+            margin-bottom: 30px;
+        }
+
+        .button {
+            display: inline-block;
+            background: var(--navy);
+            color: white;
+            padding: 11px 22px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: background 0.2s;
+        }
+
+        .button:hover {
+            background: #294362;
+            color: white;
+            text-decoration: none;
+        }
+
+        section {
+            padding: 36px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        h2 {
+            color: var(--navy);
+            font-size: 25px;
+            letter-spacing: -0.5px;
+            margin: 0 0 22px;
+        }
+
+        .entry {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 24px;
+            padding: 22px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .entry:last-child {
+            border-bottom: none;
+        }
+
+        .entry h3 {
+            color: var(--navy);
+            font-size: 17px;
+            font-weight: 600;
+            margin: 0 0 4px;
+        }
+
+        .role {
+            font-size: 15px;
+            margin: 0;
+        }
+
+        .location {
+            color: var(--muted);
+            font-size: 13px;
+            margin: 5px 0 0;
+        }
+
+        .date {
+            color: var(--muted);
+            font-size: 13px;
+            white-space: nowrap;
+            padding-top: 3px;
+        }
+
+        .company-link {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            margin-top: 40px;
+            padding: 28px 0 40px;
+            font-size: 13px;
+            color: var(--muted);
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        footer a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 0 22px;
+            }
+
+            .nav-links {
+                gap: 15px;
+            }
+
+            .nav-links a {
+                font-size: 12px;
+            }
+
+            .hero {
+                padding: 54px 0 42px;
+            }
+
+            .intro {
+                font-size: 17px;
+            }
+
+            .entry {
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .date {
+                white-space: normal;
+            }
+
+            section {
+                padding: 28px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <header>
+        <nav class="container">
+            <a class="logo" href="#home">FK.</a>
+
+            <div class="nav-links">
+                <a href="#experience">Experience</a>
+                <a href="#education">Education</a>
+                <a href="https://www.linkedin.com/in/fletcherkoebele/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container" id="home">
+
+        <!-- Introduction -->
+
+        <div class="hero">
+            <p class="eyebrow">Aerospace Engineering</p>
+
+            <h1>Fletcher Koebele</h1>
+
+            <p class="intro">
+                Aerospace engineering student at Texas A&amp;M University
+                with experience in mechanical design, robotics,
+                and aerospace systems.
+            </p>
+
+            <a class="button"
+               href="https://www.linkedin.com/in/fletcherkoebele/"
+               target="_blank" rel="noopener noreferrer">
+                Connect on LinkedIn
+            </a>
+        </div>
+
+        <!-- Incoming Positions -->
+
+        <section id="incoming">
+            <h2>Incoming Experience</h2>
+
+            <article class="entry">
+                <div>
+                    <h3>
+                        <a class="company-link"
+                           href="https://www.spacex.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            SpaceX
+                        </a>
+                    </h3>
+
+                    <p class="role">
+                        Incoming Launch Fluids Team Intern
+                    </p>
+
+                    <p class="location">Starbase, Texas</p>
+                </div>
+
+                <span class="date">January – April 2027</span>
+            </article>
+
+            <article class="entry">
+                <div>
+                    <h3>FluxWorks</h3>
+
+                    <p class="role">Incoming Engineering Intern</p>
+                </div>
+
+                <span class="date">2027</span>
+            </article>
+        </section>
+
+        <!-- Professional Experience -->
+
+        <section id="experience">
+            <h2>Engineering Experience</h2>
+
+            <article class="entry">
+                <div>
+                    <h3>
+                        Texas A&amp;M Robotics and Automation Design Lab
+                    </h3>
+
+                    <p class="role">
+                        Robotics Intern — Manipulator Team
+                    </p>
+
+                    <p class="location">College Station, Texas</p>
+                </div>
+
+                <span class="date">May 2026 – Present</span>
+            </article>
+
+            <article class="entry">
+                <div>
+                    <h3>
+                        Texas A&amp;M Robotics and Automation Design Lab
+                    </h3>
+
+                    <p class="role">
+                        Robotics Intern — Hand Team
+                    </p>
+
+                    <p class="location">College Station, Texas</p>
+                </div>
+
+                <span class="date">May – August 2025</span>
+            </article>
+
+            <article class="entry">
+                <div>
+                    <h3>
+                        <a class="company-link"
+                           href="https://www.nasa.gov/johnson/"
+                           target="_blank" rel="noopener noreferrer">
+                            NASA Johnson Space Center
+                        </a>
+                    </h3>
+
+                    <p class="role">Mechanical Engineering Intern</p>
+
+                    <p class="location">Houston, Texas</p>
+                </div>
+
+                <span class="date">June – August 2024</span>
+            </article>
+        </section>
+
+        <!-- Student Engineering Organizations -->
+
+        <section id="organizations">
+            <h2>Engineering Organizations</h2>
+
+            <article class="entry">
+                <div>
+                    <h3>
+                        <a class="company-link"
+                           href="https://www.tamuformulaelectric.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            Texas A&amp;M Formula SAE Electric
+                        </a>
+                    </h3>
+
+                    <p class="role">
+                        Structural and Thermal Engineer — Battery Team
+                    </p>
+
+                    <p class="location">College Station, Texas</p>
+                </div>
+
+                <span class="date">March 2025 – Present</span>
+            </article>
+
+            <article class="entry">
+                <div>
+                    <h3>Texas A&amp;M Formula SAE Electric</h3>
+
+                    <p class="role">
+                        Engineering Apprentice — Battery Team
+                    </p>
+                </div>
+
+                <span class="date">
+                    September 2024 – March 2025
+                </span>
+            </article>
+        </section>
+
+        <!-- Education -->
+
+        <section id="education">
+            <h2>Education</h2>
+
+            <article class="entry">
+                <div>
+                    <h3>
+                        <a class="company-link"
+                           href="https://www.tamu.edu/"
+                           target="_blank" rel="noopener noreferrer">
+                            Texas A&amp;M University
+                        </a>
+                    </h3>
+
+                    <p class="role">
+                        Bachelor of Science in Aerospace Engineering
+                    </p>
+
+                    <p class="location">College Station, Texas</p>
+                </div>
+
+                <span class="date">
+                    August 2024 – December 2028 (Expected)
+                </span>
+            </article>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+        <div class="container footer-content">
+            <span>&copy; Fletcher Koebele</span>
+
+            <a href="https://www.linkedin.com/in/fletcherkoebele/"
+               target="_blank" rel="noopener noreferrer">
+                LinkedIn
+            </a>
+        </div>
+    </footer>
+
+</body>
+</html>
