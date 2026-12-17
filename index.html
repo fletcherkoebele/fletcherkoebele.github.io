@@ -119,8 +119,10 @@ html{scroll-behavior:auto}
 .project-image-link:hover,.project-image-link:focus-visible{border-color:var(--accent)}
 .project-image-link img{display:block;width:100%;height:clamp(145px,17vw,190px);object-fit:contain}
 .project-figure figcaption{padding-top:7px;font-size:11px;line-height:1.55;color:#adbdce;overflow-wrap:anywhere}
-.project-skills{margin:17px 0 0;color:var(--muted);font-size:12px;line-height:1.6}
-.project-skills strong{color:var(--accent);font-weight:500;margin-right:5px}
+.entry-details>.location:first-child{margin-top:0}
+.project-tags{margin:17px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.project-gallery.gallery-two{grid-template-columns:repeat(2,minmax(0,1fr));max-width:640px}
+@media(max-width:480px){.project-gallery.gallery-two{grid-template-columns:minmax(0,1fr)}}
 .project-lightbox{position:fixed;inset:0;width:min(1100px,94vw);max-width:94vw;max-height:94vh;max-height:94dvh;margin:auto;background:#0b1017;color:var(--heading);border:1px solid #456177;border-radius:12px;padding:12px;overflow:auto}
 .project-lightbox::backdrop{background:rgba(3,7,12,.88)}
 .project-lightbox-toolbar{display:flex;justify-content:flex-end;gap:8px;margin-bottom:10px}
@@ -166,7 +168,12 @@ html{scroll-behavior:auto}
 <figure class="project-figure"><a class="project-image-link" href="assets/experience/radlab/radlab-brake-cad.webp" target="_blank" rel="noopener" aria-label="Enlarge Exploded CAD view of the electromagnetic brake"><img src="assets/experience/radlab/radlab-brake-cad.webp" alt="Exploded CAD view of the electromagnetic brake" loading="lazy" decoding="async"></a><figcaption>Exploded CAD assembly</figcaption></figure>
 <figure class="project-figure"><a class="project-image-link" href="assets/experience/radlab/radlab-brake-simulation.webp" target="_blank" rel="noopener" aria-label="Enlarge Electromagnetic brake simulation"><img src="assets/experience/radlab/radlab-brake-simulation.webp" alt="Electromagnetic brake simulation" loading="lazy" decoding="async"></a><figcaption>Electromagnetic simulation</figcaption></figure>
 </div>
-<p class="project-skills"><strong>Skills</strong> Mechanical design · Electromagnetic simulation · Prototyping · Testing</p>
+<div class="project-tags">
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9M8 5.3l8 4.5"/></svg>Mechanical design</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 14V7h5v7a2 2 0 0 0 4 0V7h5v7a7 7 0 0 1-14 0Z"/><path d="M5 10h5m4 0h5M7 3v1m10-1v1"/></svg>Electromagnetic simulation</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 9 8-5 8 5v9l-8 4-8-4V9Z"/><path d="m4 9 8 5 8-5m-8 5v8M8 6.5l8 5"/></svg>Prototyping</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v4H9zM8 13l2 2 5-5m-7 8h7"/></svg>Testing</span>
+</div>
 </div></details></article>
 <article class="entry spotlight"><div class="entry-main"><a class="company-logo" href="https://www.nasa.gov/" target="_blank" rel="noopener noreferrer" aria-label="NASA Johnson Space Center website (opens in a new tab)"><img src="assets/branding/nasa.svg" alt="" decoding="async"></a><div class="entry-content"><div class="company-row"><h3 class="company"><a class="company-link" href="https://www.nasa.gov/" target="_blank" rel="noopener noreferrer">NASA Johnson Space Center<span class="external-arrow" aria-hidden="true">↗</span></a></h3></div><p class="role">Mechanical Engineering Intern</p></div></div><div class="entry-details"><p class="date">June – August 2024</p><p class="location">Houston, Texas</p></div><details class="project-disclosure"><summary><span class="project-label-closed">View selected work</span><span class="project-label-open">Hide selected work</span><span class="project-chevron" aria-hidden="true"></span></summary>
 <div class="project-panel"><h4 class="project-title">Edgekey Display — Lunar Terrain Vehicle</h4>
@@ -176,7 +183,11 @@ html{scroll-behavior:auto}
 <figure class="project-figure"><a class="project-image-link" href="assets/experience/nasa/nasa-edgekey-prototype.webp" target="_blank" rel="noopener" aria-label="Enlarge Edgekey display prototype"><img src="assets/experience/nasa/nasa-edgekey-prototype.webp" alt="Edgekey display prototype" loading="lazy" decoding="async"></a><figcaption>Edgekey display prototype developed during my internship</figcaption></figure>
 <figure class="project-figure"><a class="project-image-link" href="assets/experience/nasa/nasa-edgekey-integrated.webp" target="_blank" rel="noopener" aria-label="Enlarge Edgekey display integrated into the Ground Test Unit"><img src="assets/experience/nasa/nasa-edgekey-integrated.webp" alt="Edgekey display integrated into the Ground Test Unit" loading="lazy" decoding="async"></a><figcaption>Integrated display following subsequent team development</figcaption></figure>
 </div>
-<p class="project-skills"><strong>Skills</strong> Mechanical design · Hardware prototyping · Systems integration</p>
+<div class="project-tags">
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9M8 5.3l8 4.5"/></svg>Mechanical design</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3"/></svg>Hardware prototyping</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="5" rx="1"/><rect x="2" y="16" width="6" height="5" rx="1"/><rect x="16" y="16" width="6" height="5" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/></svg>Systems integration</span>
+</div>
 </div></details></article>
 </div><h3 class="section-subheading">Student Engineering Organizations</h3><div class="experience-list"><article class="entry grouped-entry spotlight"><div class="grouped-header"><a class="company-logo wordmark" href="https://tamuformulaelectric.com/" target="_blank" rel="noopener noreferrer" aria-label="Texas A&amp;M Formula Electric website (opens in a new tab)"><img src="assets/branding/formula-electric.svg" alt="" decoding="async"></a><div><h3 class="company"><a class="company-link" href="https://tamuformulaelectric.com/" target="_blank" rel="noopener noreferrer">Texas A&amp;M Formula Electric<span class="external-arrow" aria-hidden="true">↗</span></a></h3><p class="grouped-location">College Station, Texas</p></div></div><div class="role-list"><div class="sub-role"><p class="sub-role-name">Structural and Thermal Engineer — Battery Team</p><p class="date">March 2025 – December 2026</p></div><div class="sub-role"><p class="sub-role-name">Engineering Apprentice — Battery Team</p><p class="date">September 2024 – March 2025</p></div></div><details class="project-disclosure"><summary><span class="project-label-closed">View selected work</span><span class="project-label-open">Hide selected work</span><span class="project-chevron" aria-hidden="true"></span></summary>
 <div class="project-panel"><h4 class="project-title">Formula Electric Battery System</h4>
@@ -187,9 +198,29 @@ html{scroll-behavior:auto}
 <figure class="project-figure"><a class="project-image-link" href="assets/experience/formula-electric/formula-electric-battery-fea.webp" target="_blank" rel="noopener" aria-label="Enlarge Battery system finite element analysis"><img src="assets/experience/formula-electric/formula-electric-battery-fea.webp" alt="Battery system finite element analysis" loading="lazy" decoding="async"></a><figcaption>Finite element analysis</figcaption></figure>
 <figure class="project-figure"><a class="project-image-link" href="assets/experience/formula-electric/formula-electric-battery-segments.webp" target="_blank" rel="noopener" aria-label="Enlarge Physical battery segments"><img src="assets/experience/formula-electric/formula-electric-battery-segments.webp" alt="Physical battery segments" loading="lazy" decoding="async"></a><figcaption>Manufactured battery segments</figcaption></figure>
 </div>
-<p class="project-skills"><strong>Skills</strong> Mechanical design · Structural analysis · Thermal analysis · Battery integration</p>
-</div></details></article></div>
-<p class="proprietary-notice">Selected non-confidential work is displayed above. Certain project details and documentation are withheld due to proprietary or confidentiality restrictions. My résumé and additional non-confidential project information are <a id="project-request-link" href="mailto:fletcher@fletcherkoebele.com">available upon request</a>.</p>
+<div class="project-tags">
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9M8 5.3l8 4.5"/></svg>Mechanical design</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19 12 5l9 14H3Zm4.5-7h9M12 5v14M3 19l13.5-7M21 19 7.5 12"/></svg>Structural analysis</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14V5a2 2 0 0 1 4 0v9a4 4 0 1 1-4 0Z"/><path d="M12 11v6m4-10h3m-3 4h3"/></svg>Thermal analysis</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M19 10h2v4h-2M8 12h5m-2.5-2.5v5"/></svg>Battery integration</span>
+</div>
+</div></details></article>
+<article class="entry spotlight"><div class="entry-main"><a class="company-logo" href="https://www.frc2468.org/" target="_blank" rel="noopener noreferrer" aria-label="FIRST Robotics Competition Team 2468 website (opens in a new tab)"><img src="assets/branding/2468logo.svg" alt="" decoding="async"></a><div class="entry-content"><div class="company-row"><h3 class="company"><a class="company-link" href="https://www.frc2468.org/" target="_blank" rel="noopener noreferrer">FIRST Robotics Competition Team 2468<span class="external-arrow" aria-hidden="true">↗</span></a></h3></div><p class="role">Lead Driver, Subsystem Design Lead</p></div></div><div class="entry-details"><p class="location">Austin, Texas</p></div><details class="project-disclosure"><summary><span class="project-label-closed">View selected work</span><span class="project-label-open">Hide selected work</span><span class="project-chevron" aria-hidden="true"></span></summary>
+<div class="project-panel"><h4 class="project-title">Competition Robot &amp; Roller Assembly</h4>
+<p class="project-summary">text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text text</p>
+<div class="project-gallery gallery-two">
+<figure class="project-figure"><a class="project-image-link" href="assets/experience/FRC2468/frc-2468-competition-robot.webp" target="_blank" rel="noopener" aria-label="Enlarge FRC Team 2468 competition robot"><img src="assets/experience/FRC2468/frc-2468-competition-robot.webp" alt="FRC Team 2468 competition robot" loading="lazy" decoding="async"></a><figcaption>Competition robot</figcaption></figure>
+<figure class="project-figure"><a class="project-image-link" href="assets/experience/FRC2468/frc-2468-roller-assembly.webp" target="_blank" rel="noopener" aria-label="Enlarge FRC Team 2468 roller assembly"><img src="assets/experience/FRC2468/frc-2468-roller-assembly.webp" alt="FRC Team 2468 roller assembly" loading="lazy" decoding="async"></a><figcaption>Roller assembly</figcaption></figure>
+</div>
+<div class="project-tags">
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9M8 5.3l8 4.5"/></svg>Mechanical design</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/><path d="M11 7h6v6M7 11v6h6"/></svg>Subsystem design</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 7V3m-2 0h4M8 16h8M2 11v5m20-5v5"/><circle cx="8.5" cy="12" r=".8"/><circle cx="15.5" cy="12" r=".8"/></svg>Robotics</span>
+<span class="interest"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="11" rx="4"/><path d="M7 10v5m-2.5-2.5h5m6-1h.1m3 3h.1"/></svg>Robot operation</span>
+</div>
+</div></details></article>
+</div>
+<p class="proprietary-notice">Selected non-confidential work is displayed above. Certain project details and documentation are withheld due to proprietary or confidentiality restrictions. My résumé and additional non-confidential project information are <a id="project-request-link" href="#contact">available upon request</a>.</p>
 </section>
 <section id="education"><p class="section-label">02 / Academic Background</p><h2>Education</h2><article class="education-card spotlight"><div class="education-main"><div class="company-logo"><img src="assets/branding/tamu.svg" alt="" decoding="async"></div><div><h3>Texas A&amp;M University</h3><p class="education-degree">Bachelor of Science in Aerospace Engineering</p><p class="location">College Station, Texas</p></div></div><div class="graduation"><p class="graduation-label">Expected Graduation</p><p class="graduation-date">December 2028</p></div></article><div class="campus-photo" role="img" aria-label="Texas A&amp;M campus"></div></section>
 <section id="interests"><p class="section-label">03 / Beyond Engineering</p><h2>Interests</h2><div class="interests-panel spotlight">
