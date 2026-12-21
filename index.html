@@ -49,23 +49,34 @@ nav.container{
   display:flex;align-items:center;gap:25px;width:max-content;
   max-width:calc(100% - 32px);margin:0 auto;padding:0 10px 0 23px;
   min-height:54px;pointer-events:auto;
-  border-radius:18px;border:1px solid #c9e5ff40;border-top-color:#d8efff78;
-  background:linear-gradient(155deg,#d9edff21,transparent 47%,#abcfff09),#0e1722;
-  box-shadow:inset 0 1px #ffffff0a,0 6px 22px #02071238,0 2px 4px #02071220;
+  position:relative;border-radius:18px;border:1px solid #c9e5ff40;
+  background:linear-gradient(165deg,#d9edff22,transparent 46%,#abcfff0e),
+    linear-gradient(0deg,#bbddff0b,transparent 18%,transparent 80%,#ffffff0a),#0e1722;
+  box-shadow:inset 0 2px 3px #fff1,inset 0 -2px 4px #b4dfff12,0 7px 22px #02071245,0 2px 5px #02071235;
   transition:background-color .24s,box-shadow .24s
 }
-header.scrolled nav{box-shadow:inset 0 1px #ffffff0c,0 8px 28px #02071252,0 2px 5px #02071229}
+/* A narrow reflected rim leaves the links and their focus outlines clear. */
+@supports (mask-composite:exclude){
+  nav.container::before{
+    content:"";position:absolute;inset:-1px;border-radius:inherit;padding:1px;pointer-events:none;
+    background:linear-gradient(154deg,#f5fcffcc,#cde7ff42 23%,transparent 48%,#bfdfff26 75%,#ecf9ff99);
+    mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);
+    mask-composite:exclude
+  }
+}
+header.scrolled nav{box-shadow:inset 0 2px 4px #ffffff15,inset 0 -2px 4px #b4dfff14,0 10px 30px #02071266,0 2px 5px #02071242}
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   nav.container{
-    background-color:rgba(10,17,26,.26);
-    -webkit-backdrop-filter:blur(18px) saturate(165%);
-    backdrop-filter:blur(18px) saturate(165%)
+    background-color:rgba(8,16,26,.31);
+    -webkit-backdrop-filter:blur(14px) saturate(165%);
+    backdrop-filter:blur(14px) saturate(165%)
   }
-  header.scrolled nav{background-color:rgba(10,17,26,.46)}
+  header.scrolled nav{background-color:rgba(8,16,26,.57)}
+  nav.container.lens{backdrop-filter:blur(8px) saturate(165%) url(#nav-lens)}
 }
 nav a{
   display:inline-flex;align-items:center;justify-content:center;position:relative;
-  min-height:44px;font-size:13px;font-weight:500;color:#afbbca;line-height:1.3;
+  min-height:44px;font-size:13px;font-weight:500;color:#d2deea;text-shadow:0 1px 3px #08132099;line-height:1.3;
   transition:color .2s
 }
 nav a:focus-visible{outline-offset:1px;border-radius:5px}
@@ -139,17 +150,17 @@ body{position:relative;isolation:isolate;background:var(--background)}
 .summit-pulse{fill:none;stroke:#b6e3f5;stroke-width:1.4;opacity:0;transform-box:fill-box;transform-origin:center}.ascent-complete .summit-pulse{animation:summit-pulse 1.35s ease-out 1}@keyframes summit-pulse{0%{opacity:.8;transform:scale(.8)}100%{opacity:0;transform:scale(3.4)}}
 /* Use one frosted surface per panel, including each full experience group. */
 .experience-list,.education-card,.interests-panel,.contact-card{
-  background:linear-gradient(130deg,#c2e5ff13,transparent 48%),#121c27;
-  border-color:#b1d8f338;
-  border-top-color:#c4e5ff59;
-  box-shadow:inset 0 1px #ffffff07,0 8px 24px #02091320;
+  background:linear-gradient(132deg,#c2e5ff17,transparent 40%,transparent 76%,#a4d9ff08),#121c27;
+  border-color:#b1d8f340;
+  border-top-color:#d6edff70;
+  box-shadow:inset 0 1px 2px #ffffff12,inset 0 -1px 1px #bae2ff0b,0 10px 28px #02091330;
 }
 @supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
   @media not all and (prefers-reduced-transparency:reduce){
     .experience-list,.education-card,.interests-panel,.contact-card{
       background-color:rgba(15,25,36,.48);
-      -webkit-backdrop-filter:blur(5px) saturate(130%);
-      backdrop-filter:blur(5px) saturate(130%);
+      -webkit-backdrop-filter:blur(6px) saturate(130%);
+      backdrop-filter:blur(6px) saturate(130%);
     }
   }
 }
@@ -727,6 +738,46 @@ dialog.addEventListener('close',()=>{image.removeAttribute('src');trigger?.focus
  terrain.addEventListener('load',queue);
  finePointer.addEventListener('change',()=>{clear();prepare()});
  prepare();
+})();
+</script>
+<svg width="0" height="0" style="position:absolute;pointer-events:none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <defs><filter id="nav-lens" x="0%" y="0%" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feImage id="nav-map" preserveAspectRatio="none" width="100%" height="100%" result="map"/>
+    <feDisplacementMap in="SourceGraphic" in2="map" scale="22" xChannelSelector="R" yChannelSelector="G"/>
+  </filter></defs>
+</svg>
+<script>
+(()=>{
+  // Use the CSS frost elsewhere. Chromium supports local SVG backdrop filters.
+  const nav=document.querySelector('nav.container'),map=document.getElementById('nav-map');
+  if(!nav || !window.ResizeObserver || !window.SVGFEDisplacementMapElement ||
+     !/Chrome\//.test(navigator.userAgent) || !CSS.supports('backdrop-filter','url(#nav-lens)')) return;
+  const reduce=matchMedia('(prefers-reduced-transparency: reduce)');
+  const canvas=document.createElement('canvas'),ctx=canvas.getContext('2d');
+  if(!ctx)return;
+  function updateLens(){
+    if(reduce.matches){nav.classList.remove('lens');return;}
+    if(nav.classList.contains('lens') && canvas.width===nav.offsetWidth && canvas.height===nav.offsetHeight)return;
+    const w=canvas.width=nav.offsetWidth,h=canvas.height=nav.offsetHeight;
+    if(!w||!h)return;
+    const r=parseFloat(getComputedStyle(nav).borderTopLeftRadius);
+    const img=ctx.createImageData(w,h),p=img.data;
+    // Bend only the outer 10 CSS pixels inward along the rounded edge normal.
+    for(let y=0,k=0;y<h;y++)for(let x=0;x<w;x++,k+=4){
+      const dx=Math.max(r,Math.min(w-r,x+.5))-x-.5;
+      const dy=Math.max(r,Math.min(h-r,y+.5))-y-.5;
+      const d=Math.hypot(dx,dy),t=Math.max(0,Math.min(1,1-(r-d)/10));
+      const gain=108*t*t*(3-2*t)/(d||1);
+      p[k]=127.5+gain*dx;p[k+1]=127.5+gain*dy;p[k+3]=255;
+    }
+    ctx.putImageData(img,0,0);
+    map.setAttribute('href',canvas.toDataURL());
+    nav.classList.add('lens');
+  }
+  map.addEventListener('error',()=>nav.classList.remove('lens'));
+  updateLens();
+  new ResizeObserver(updateLens).observe(nav,{box:'border-box'});
+  reduce.addEventListener('change',updateLens);
 })();
 </script>
 </body>
